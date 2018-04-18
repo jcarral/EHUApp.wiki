@@ -1,5 +1,5 @@
 
-* Inicio
+* [Inicio](Home)
     * Introduccion
     * Instalación
     * Configuración
