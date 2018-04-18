@@ -1,1 +1,2 @@
-Welcome to the EHUApp wiki!
+EhuAPP es una aplicación de código abierto para la gestión de los horarios de las asignaturas y tutorias de la UPV-EHU. 
+Esta wiki está orientada al desarrollador que desea contribuir o trabajar con la aplicación.
