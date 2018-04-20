@@ -1,11 +1,10 @@
 
 * [Inicio](Home)
-    * Introduccion
     * Instalación
     * Configuración
 * Arquitectura
 * Estructura principal
-* Libreria Scraping
+* [Libreria Scraping](ScrapingHome)
     * Estructura
     * Tecnología
     * Configuración
