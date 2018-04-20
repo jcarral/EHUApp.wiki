@@ -7,14 +7,17 @@
 * [Código de conducta](CODEOFCONDUCT)
 * [Licencia](licencia)
 * [Arquitectura](arquitectura)
-* [Libreria Scraping](ScrapingHome)
+---
+* [**Libreria Scraping**](ScrapingHome)
     * Estructura
     * Configuración
     * Pruebas
+---
 * Servidor
     * Estructura
     * Modelo de datos
     * Configuración
+---
 * Cliente
     * Estructura
     * Casos de uso
