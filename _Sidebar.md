@@ -1,22 +1,21 @@
+<p align="center">
+  <img src = "https://i.imgur.com/86Ul6MD.png" width=64 height=64>
+</p>
 
 * [Inicio](Home)
-    * [Contribución](contribuir)
-    * [Código de conducta](CODEOFCONDUCT)
-    * [Licencia](licencia)
-* Arquitectura
-* Estructura principal
+* [Contribución](contribuir)
+* [Código de conducta](CODEOFCONDUCT)
+* [Licencia](licencia)
+* [Arquitectura](arquitectura)
 * [Libreria Scraping](ScrapingHome)
     * Estructura
-    * Tecnología
     * Configuración
     * Pruebas
 * Servidor
     * Estructura
-    * Tecnologias
     * Modelo de datos
     * Configuración
 * Cliente
     * Estructura
-    * Tecnologías
     * Casos de uso
     * Configuración
