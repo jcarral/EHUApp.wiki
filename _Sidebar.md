@@ -1,7 +1,8 @@
 
 * [Inicio](Home)
-    * Instalación
-    * Configuración
+    * [Contribución](contribuir)
+    * [Código de conducta](CODEOFCONDUCT)
+    * [Licencia](licencia)
 * Arquitectura
 * Estructura principal
 * [Libreria Scraping](ScrapingHome)

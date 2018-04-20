@@ -4,17 +4,17 @@
 
 ---
 
-1. [¿Qué es EHUApp?]()
-2. [¿Para qué sirve?]()
-3. [¿Qué problema resuelve?]()
-4. [¿Cómo está diseñado?]()
+1. [¿Qué es EHUApp?](#qué-es-ehuapp)
+2. [¿Para qué sirve?](#para-qué-sirve)
+3. [¿Qué problema resuelve?](#qué-problema-resuelve)
+4. [¿Cómo está diseñado?](#cómo-está-diseñado)
 
 
 ## ¿Qué es EHUApp?
 Es un servicio gratuito para la gestión de información de la universidad de la UPV-EHU. 
 
 ## ¿Para qué sirve?
-
+La funcionalidad principal de este servicio es la de ofrecer al estudiante una alternativa para la gestión de horarios y la consulta de información de la universidad.
 
 ## ¿Qué problema resuelve?
 La universidad ofrece diferentes alternativas para la consulta de sus horarios, mediante su web, la plataforma gaur o a través de la herramienta WebUntis. Todas estás opciones cumplen con las necesidades más básicas pero son utilidades que están sujetas a las modificaciones que realice la universidad.
