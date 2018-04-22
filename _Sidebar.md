@@ -18,7 +18,7 @@
     * Modelo de datos
     * Configuración
 ---
-* Cliente
-    * Estructura
-    * Casos de uso
-    * Configuración
+* [Cliente](EHUAppHome)
+    * [Primeros pasos](EHUAppGetStarted)
+    * [Estructura](EHUAppStructure)
+    * [Casos de uso](EHUAppUseCases)
