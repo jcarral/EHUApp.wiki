@@ -9,8 +9,8 @@
 * [Arquitectura](arquitectura)
 ---
 * [**Libreria Scraping**](ScrapingHome)
-    * Estructura
-    * Configuración
+    * [Primeros pasos](ScrapingGetStarted)
+    * [API](ScrapingAPI)
     * Pruebas
 ---
 * Servidor
