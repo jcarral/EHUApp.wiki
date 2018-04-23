@@ -4,6 +4,10 @@ En esta aplicación toman parte tres tipos de actores: Usuarios anónimos, Usuar
 
 ## Anónimos:
 
+<p align="center">
+  <img src="https://i.imgur.com/FFMKR8K.png" height=300/>
+</p>
+
 * **Iniciar sesión** El usuario puede iniciar sesión utilizando su correo electrónico y contraseña.
 
 * **Registro** El usuario se registra proporcionando un correo electronico, contraseña y nombre. En caso de éxito se inicia sesión automaticamente.
@@ -11,6 +15,10 @@ En esta aplicación toman parte tres tipos de actores: Usuarios anónimos, Usuar
 * **Recuperar contraseña** El usuario puede recuperar su contraseña introduciendo su correo electrónico al que se le envía un mensaje para recuperar sus credenciales.
 
 ## Registrados:
+
+<p align="center">
+  <img src="https://i.imgur.com/XN3EwB5.png" height=500/>
+</p>
 
 * **Cerrar Sesión** El estudiante, tras hacer click en el boton de la página inicial, cierra la sesión. Se borran los datos del almacenamiento local.
 * **Realizar búsqueda** El estudiante selecciona el tipo de búsqueda que desea realizar, por decto es de grados, introduce el texto que desea buscar y se muestra una lista con las posibles coincidencias.
@@ -34,6 +42,11 @@ En esta aplicación toman parte tres tipos de actores: Usuarios anónimos, Usuar
 * **Cambiar idioma** El estudiante selecciona el nuevo idioma. Se recarga la aplicación los menús en el nuevo idioma.
 
 ## Administradores:
+
+<p align="center">
+  <img src="https://i.imgur.com/Dl1fVJD.png" height=300/>
+</p>
+
 La figura del administrador hereda todas las funcionalidades del usuario registrado.
 
 * **Cargar datos** El administrador selecciona un grado que desea actualizar. 
