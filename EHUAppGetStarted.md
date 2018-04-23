@@ -1,10 +1,10 @@
-1. [Prerequisitos](#prerequisitos)
+1. [Prerrequisitos](#prerrequisitos)
 2. [Instalar proyecto](#instalar-proyecto)
 3. [Configurar variables](#configurar-variables)
 
 ---
 
-## Prerequisitos
+## Prerrequisitos
 
 Para empezar a trabajar en el proyecto se requieren tener instaladas una serie de herramientas, sin ellas no es posible trabajar.
 

@@ -3,7 +3,8 @@
 
 ---
 
-## Prerequisitos
+
+## Prerrequisitos
 
 Para poder utilizar está libreria solo se requiere tener instaladas las siguientes herramientas:
 

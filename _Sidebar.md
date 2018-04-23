@@ -11,12 +11,12 @@
 * [**Libreria Scraping**](ScrapingHome)
     * [Primeros pasos](ScrapingGetStarted)
     * [API](ScrapingAPI)
-    * Pruebas
+    * [Pruebas](ScrapingTest)
 ---
-* Servidor
-    * Estructura
-    * Modelo de datos
-    * Configuración
+* [Servidor](EHUServerHome)
+    * [Primeros pasos](EHUServerGetStarted)
+    * [Estructura](EHUServerStructure)
+    * [Modelo de datos](EHUServerData)
 ---
 * [Cliente](EHUAppHome)
     * [Primeros pasos](EHUAppGetStarted)
