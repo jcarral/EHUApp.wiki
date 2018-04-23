@@ -20,5 +20,6 @@
 ---
 * [Cliente](EHUAppHome)
     * [Primeros pasos](EHUAppGetStarted)
+    * [Contribución](EHUAppContributing)
     * [Estructura](EHUAppStructure)
     * [Casos de uso](EHUAppUseCases)
