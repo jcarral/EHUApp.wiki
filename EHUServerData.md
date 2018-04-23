@@ -1,25 +1,27 @@
 Esta sección describe la estructura de datos de la aplicación. El contenido está almacenado en un objeto JSON dividido en nodos.
 
-1. [EHU](ehu)
-    1. [Subjects]()
-        1. [Summary]()
-        2. [Schedule]()
-        3. [Detail]()
-    2. [Teachers]()
-    3. [Grades]()
-        1. [Subjects]()
-        2. [Teachers]()
-    4. [Search]()
-    5. [Calendars]()
-2. [Users]()
-    1. [Data]()
-    2. [Schedule y Teachers]()
-    3. [Role]()
+1. [EHU](1-ehu)
+    1. [Subjects](11-subjects)
+        1. [Summary](111-summary)
+        2. [Schedule](112-schedule)
+        3. [Detail](113-detail)
+    2. [Teachers](12-teachers)
+    3. [Grades](13-grades)
+        1. [Subjects](131-subjects)
+        2. [Teachers](132-teachers)
+    4. [Search](14-search)
+    5. [Calendars](15-calendars)
+2. [Users](2-users)
+    1. [Data](21-data)
+    2. [Schedule y Teachers](22-schedule-y-teachers)
+    3. [Role](23-role)
+
+---
+
 ```
 root
 |- ehu
 |- users
-|- subscriptions
 ```
 
 ## 1. EHU
