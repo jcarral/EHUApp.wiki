@@ -15,7 +15,14 @@ El primer paso es generar los ficheros necesarios para Android, para ello ejecut
 ```
 $ npm run eject
 ```
-
+Vincular todas las librerias utilizadas
+```
+$ react-native link
+```
+Añadir libreria para renderizar los iconos en el fichero `android/app/build.graddle`, para eso hay que incluir la siguiente linea en el fichero:
+```
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
+```
 A continuación crear la carpeta para los assets
 
 ```
@@ -32,5 +39,5 @@ Por último generar la apk
 $ cd android
 ```
 ```
-./gradlew assembleDebug
+$ ./gradlew assembleDebug
 ```
