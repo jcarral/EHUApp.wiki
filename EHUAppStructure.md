@@ -18,7 +18,7 @@ app
 |   |- screens
 |- components
 |- config
-|- grade
+|- degree
 |   |- screens
 |- lib
 |- locale
@@ -57,7 +57,7 @@ config
 |- store.js
 
 ```
-* **grade:** Modulo responsable de las vistas de los grados y sus acciones.
+* **degree:** Modulo responsable de las vistas de los grados y sus acciones.
 
 * **lib:** Directorio donde se guardan todos los ficheros con funciones reutilizables.
 

@@ -6,7 +6,7 @@ Esta sección describe la estructura de datos de la aplicación. El contenido es
         2. [Schedule](112-schedule)
         3. [Detail](113-detail)
     2. [Teachers](12-teachers)
-    3. [Grades](13-grades)
+    3. [Degrees](13-degrees)
         1. [Subjects](131-subjects)
         2. [Teachers](132-teachers)
     4. [Search](14-search)
@@ -32,7 +32,7 @@ En este nodo se almacenan todos los datos obtenidos de la página web de la univ
 ehu
 |- subjects
 |- teachers
-|- grades
+|- degrees
 |- search
 |- calendars
 ```
@@ -59,7 +59,7 @@ Resumen de la asignatura.
 |   |- course
 |   |- credits
 |   |- departament
-|   |- grade
+|   |- degree
 |   |- href
 |   |- name
 |   |- school
@@ -100,7 +100,7 @@ Información detallada de la guía docente de la asignatura.
 |   |– content
 |   |– course
 |   |– description
-|   |– grade
+|   |– degree
 |   |– name
 |   |– observation
 |   |– ordinary_announcement
@@ -129,10 +129,10 @@ Lista de profesores de la universidad. Se trata de un objeto donde la clave est�
 |       |- place
 ```
 
-### 1.3 **Grades**
+### 1.3 **Degrees**
 Lista con los grados de la universidad divididos por el campus al que pertenece y el codigo de la escuela.
 ```
-grades
+degrees
 |- BI
 |- AR
 |- GI
@@ -147,7 +147,7 @@ GINFOR20
 |- data
 |   |- contact
 |   |- href
-|   |- minimun-grade
+|   |- minimun-degree
 |   |- name
 |   |- summary
 |- subjects
@@ -171,7 +171,7 @@ Este node almacena el resumen de los datos para realizar las búsquedas de forma
 
 ```
 search
-|- grades
+|- degrees
 |- subjects
 |- teachers
 ```

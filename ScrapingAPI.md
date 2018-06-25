@@ -21,7 +21,7 @@ yarn add ehu-scraping
 
 Una vez instalada la librería hay que importarla en el proyecto.
 ```javascript
-import {University, Grade } from 'ehu-scraping';
+import {University, Degree } from 'ehu-scraping';
 const { University } = require('ehu-scraping');
 ```
 
@@ -29,10 +29,10 @@ Luego, basta con utilizar las funciones de los objetos que se han importado. Par
 
 ```javascript
 // Lista de grados del campus de Bizkaia
-const listaDeGrados = University.getGradesList({campus: 'BI'}); 
+const listaDeGrados = University.getDegreesList({campus: 'BI'}); 
 
 //Asignaturas de la carrera de informatica de la FISS
-const gradoInformatica = new Grade('GINFOR20');
+const gradoInformatica = new Degree('GINFOR20');
 const asignaturasInfor = gradoInformatica.getSubjects(); 
 ```
 
@@ -41,18 +41,18 @@ const asignaturasInfor = gradoInformatica.getSubjects();
 La lista de funciones disponibles es la siguiente, para más información acceder a la información detallada.
 
 - [University](ScrapingUniversity#university)
-	- [static getGradesList([data])](ScrapingUniversity#static-getdegreeslistdata--promise)
+	- [static getDegreesList([data])](ScrapingUniversity#static-getdegreeslistdata--promise)
 	- [static getCampus()](ScrapingUniversity#static-getcampus--object)
-	- [static getGradesUrl()](ScrapingUniversity#static-getdegreesurl--string)
-- [Grade](ScrapingGrade.md#degree)
-	- [getSummary()](ScrapingGrade#getsummary--promise)
-	- [getSubjects([course])](ScrapingGrade#getsubjectscourse--promise)
-	- [getTeachers()](ScrapingGrade#getteachers--promise)
-	- [getURL()](ScrapingGrade#static-geturl--string)
-	- [static getName(code)](ScrapingGrade#static-getnamecode--string)
-	- [static getCode(codeName)](ScrapingGrade#static-getcodename--string)
-	- [code](ScrapingGrade#code--string)
-	- [school](ScrapingGrade#school--string)
+	- [static getDegreesUrl()](ScrapingUniversity#static-getdegreesurl--string)
+- [Degree](ScrapingDegree.md#degree)
+	- [getSummary()](ScrapingDegree#getsummary--promise)
+	- [getSubjects([course])](ScrapingDegree#getsubjectscourse--promise)
+	- [getTeachers()](ScrapingDegree#getteachers--promise)
+	- [getURL()](ScrapingDegree#static-geturl--string)
+	- [static getName(code)](ScrapingDegree#static-getnamecode--string)
+	- [static getCode(codeName)](ScrapingDegree#static-getcodename--string)
+	- [code](ScrapingDegree#code--string)
+	- [school](ScrapingDegree#school--string)
 - [Subject](ScrapingSubject#subject)
 	- [getSummary()](ScrapingSubject#getsummary--promise)
 	- [getDetail()](ScrapingSubject#getdetail--promise)
