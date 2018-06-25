@@ -23,5 +23,6 @@
     * [Contribución](EHUAppContributing)
     * [Estructura](EHUAppStructure)
     * [Casos de uso](EHUAppUseCases)
+	* [Traducción](EHUAppLocale)
 	* [Generar APP](EHUAppBuild)
 	* [Tests](EHUAppTest)
